@@ -47,3 +47,4 @@ jupyterlab
 gradio
 langchain_huggingface
 litellm
+langchain-tavily
