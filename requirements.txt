@@ -48,3 +48,6 @@ gradio
 langchain_huggingface
 litellm
 langchain-tavily
+SpeechRecognition
+SpeechRecognition[audio]
+openai[voice_helpers]
