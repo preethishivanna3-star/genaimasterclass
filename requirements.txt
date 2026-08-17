@@ -51,3 +51,4 @@ langchain-tavily
 SpeechRecognition
 SpeechRecognition[audio]
 openai[voice_helpers]
+mcp[cli]
